@@ -1,4 +1,4 @@
-# Gateway Hackathon — AI Customer Support Triage
+# Hackathon — AI Customer Support Triage
 
 An AI-powered customer support triage system that ingests raw customer messages (plain text, email threads, chat transcripts, support logs, and uploaded documents), extracts individual messages, and classifies each one with structured JSON output suitable for routing to the right support team.
 
@@ -403,9 +403,7 @@ gateway-hackathon/
 │   ├── actions/
 │   │   ├── triage.ts          # Server action: extract + classify
 │   │   └── queue.ts           # Queue status server action
-│   ├── dashboard/             # Queue overview (scaffold)
 │   ├── upload/                # Live triage test UI
-│   └── evaluation/            # Benchmark metrics (scaffold)
 ├── components/
 │   ├── upload/
 │   │   └── triage-test-panel.tsx
@@ -576,10 +574,8 @@ Useful for UI development, CI, and demos when API quota is unavailable.
 
 | Route | Description |
 |-------|-------------|
-| `/` | Redirects to dashboard |
-| `/dashboard` | Queue overview and triage activity |
+| `/` | Redirects to upload |
 | `/upload` | **Live triage test** — paste messages, view classifications and queue status |
-| `/evaluation` | Model accuracy benchmarks (scaffold — future phase) |
 
 ---
 
@@ -623,4 +619,4 @@ When confidence is low, routing to a human agent is safer than auto-routing to t
 
 ## License
 
-Private — Gateway Hackathon project.
+Private — Manali Akbari.
